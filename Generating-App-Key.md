@@ -7,7 +7,8 @@ This document can be used as a reference on how to generate the required _App Ke
 Each application created in the Plattar CMS has a unique [V4 UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier). The primary UUID for the application never changes and is never replicated. The application ID is required to perform a GET request to generate the SDK's _App Key_. The UUID for your application will be visible in the browser taskbar when you navigate to the dashboard. Perform the following.
 
 1. Login/Register to the [Plattar CMS](https://www.plattar.com/login/)
-2. Note down your Application ID from the browser navbar. It will look like _cms/#/dashboard?appid={YOUR APP ID}_
+2. Go to your Dashboard. It is the first page when you login to the CMS.
+3. Note down your Application ID from the browser navbar. It will look like _cms/#/dashboard?appid={YOUR APP ID}_
 
 #### The App Key
 
